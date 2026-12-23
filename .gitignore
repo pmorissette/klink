@@ -66,3 +66,13 @@ docs/source/.ipynb_checkpoints/
 
 # editor
 .vscode
+
+# Benchmarks
+.benched/
+
+# AI
+ROADMAP.md
+AGENTS.md
+HUMANS.md
+.github/hooks/sdlc.json
+.superpowers

@@ -38,7 +38,7 @@ check-dist:  ## check sdist and wheel contents
 	check-dist -v --rebuild
 
 check-types:  ## check Python types (advisory)
-	ty check klink
+	python -m ty check klink
 
 checks: check-dist  ## run distribution checks
 check: checks
